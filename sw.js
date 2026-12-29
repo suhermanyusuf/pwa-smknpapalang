@@ -2,7 +2,7 @@
 // Hanya cache "cangkang" (shell), bukan data aplikasi
 // Data aplikasi (menu, order) tetap online via Apps Script
 
-const CACHE_NAME = 'warung-pwa-v1';
+const CACHE_NAME = 'smknpapalang-pwa-v1';
 const SHELL_FILES = [
   './',
   './index.html',
